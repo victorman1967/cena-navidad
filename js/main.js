@@ -381,6 +381,10 @@
       const name = $('#wishName').value.trim();
       const text = $('#wishText').value.trim();
       if (!name || !text) return;
+      if (wishes.all().length >= 200) {
+        showToast('Máximo 200 mensajes en el muro.');
+        return;
+      }
       wishes.add({
         id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
         name: name.slice(0, 30),
