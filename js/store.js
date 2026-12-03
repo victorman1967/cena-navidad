@@ -64,7 +64,7 @@
       const response = await fetch(`${url}/storage/v1/object/list/${bucket}`, {
         method: 'POST',
         headers: headers(),
-        body: JSON.stringify({ prefix: '', limit: 100, sortBy: { column: 'name', order: 'desc' } })
+        body: JSON.stringify({ prefix: '', limit: 200, sortBy: { column: 'name', order: 'desc' } })
       });
       if (!response.ok) return [];
       const objects = await response.json();

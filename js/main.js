@@ -286,8 +286,8 @@
       const images = Array.from(files).filter((file) => file.type.startsWith('image/'));
       if (!images.length) return;
       const current = photos.all();
-      if (current.length + images.length > 30) {
-        showToast('Máximo 30 fotos en la galería.');
+      if (current.length + images.length > 200) {
+        showToast('Máximo 200 fotos en la galería.');
         return;
       }
       showToast('Añadiendo fotos… 📸');
